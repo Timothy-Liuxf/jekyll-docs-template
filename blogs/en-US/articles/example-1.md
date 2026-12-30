@@ -1,4 +1,4 @@
-# Sample Article
+# Sample Article (1)
 
 ## Table of Contents
 
