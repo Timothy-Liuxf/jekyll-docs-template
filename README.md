@@ -1,5 +1,7 @@
 # jekyll-docs-template
 
+[中文（大陆简体）](./README.zh-CN.md) | [中文（台灣繁體）](./README.zh-TW.md) | [Français (France)](./README.fr-FR.md)
+
 A lightweight, customizable Jekyll template for building multilingual documentation sites on GitHub Pages.
 
 ## [Read Blogs](./blogs/)
