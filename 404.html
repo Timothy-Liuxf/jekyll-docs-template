@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en-US">
+
+<head>
+  <meta charset='utf-8'>
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <script>
+    const current_url = window.location.origin + window.location.pathname;
+    const paths = current_url.split('/');
+    const pattern = /^(zh-CN|zh-TW|en-US|fr-FR)$/;
+    const lang_index = paths.findIndex(path => pattern.test(path));
+
+    const lang_redirects = {
+      'root': 'zh-CN',
+      'default': 'en-US',
+      'en-US': 'zh-CN',
+      'zh-TW': 'zh-CN',
+      'fr-FR': 'en-US',
+    };
+    if (lang_index !== -1) {
+      const lang = paths[lang_index];
+
+      if (lang === lang_redirects.root) {
+        window.location.href = paths.slice(0, 4).join('/') + '/unavailable.html';
+      } else {
+        const new_paths = [...paths];
+        new_paths[lang_index] = lang_redirects[lang] ?? lang_redirects.default;
+        window.location.href = new_paths.join('/').replace(/\.md$/, '.html');
+      }
+    } else {
+      window.location.href = paths.slice(0, 4).join('/') + '/unavailable.html';
+    }
+  </script>
+</head>
+
+<body>
+  <h2>404</h2>
+</body>
+
+</html>

@@ -1,0 +1,49 @@
+# Keep every URL inside the language block it belongs to. The navigation mirrors
+# each language's catalog, including entries whose translated Markdown is absent.
+zh-CN:
+  label: 中文站内导航
+  home_label: 中文首页
+  open_label: 展开导航
+  close_label: 隐藏导航
+  home_url: /blogs/zh-CN/
+  sections:
+    - title: 文章
+      items:
+        - title: 示例文章
+          url: /blogs/zh-CN/articles/example.html
+
+zh-TW:
+  label: 中文站內導覽
+  home_label: 中文首頁
+  open_label: 展開導覽
+  close_label: 隱藏導覽
+  home_url: /blogs/zh-TW/
+  sections:
+    - title: 文章
+      items:
+        - title: 示例文章
+          url: /blogs/zh-TW/articles/example.html
+
+en-US:
+  label: English site navigation
+  home_label: English home
+  open_label: Show navigation
+  close_label: Hide navigation
+  home_url: /blogs/en-US/
+  sections:
+    - title: Articles
+      items:
+        - title: Sample Article
+          url: /blogs/en-US/articles/example.html
+
+fr-FR:
+  label: Navigation du site en français
+  home_label: Accueil français
+  open_label: Afficher la navigation
+  close_label: Masquer la navigation
+  home_url: /blogs/fr-FR/
+  sections:
+    - title: Articles
+      items:
+        - title: Exemple d’article
+          url: /blogs/fr-FR/articles/example.html
